@@ -7,7 +7,7 @@
 
 ## IIC9.0 Memberships 
 
-![](https://img.shields.io/badge/Total_Members-46-purple) </br>
+![](https://img.shields.io/badge/Total_Members-45-purple) </br>
 ![](https://img.shields.io/badge/Total_Innovation_Ambassadors-34-yellow) ![](https://img.shields.io/badge/Innovation_Ambassadors_Nominated_in_9.0-0-yellow)
 
 | S.No | Membership ID    | Name                                                         |   Department/Branch  |    Innovation Ambassador |
@@ -29,32 +29,31 @@
 | 15   | IIC9.0-SC-045    |  [Sarvesh J R]()        | DAS          |  ![](https://img.shields.io/badge/Completed-2627-darkgreen) | 
 | 16   | IIC9.0-SC-046    |  [Adarsh S]()           | DAS          |  ![](https://img.shields.io/badge/Completed-2627-darkgreen) |
 | 17   | IIC9.0-SC-047    | [Rithanya S]()          | ARC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 18   | IIC9.0-SC-049    | [Dhaniksha V]()         | EEE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 19   | IIC9.0-SC-050    | [Nikkil Prithvin R R]() | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 20   | IIC9.0-SC-051    | [A Ritesh]()            | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 21   | IIC9.0-SC-052    | [Lakshitha Kumar V M]() | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 22   | IIC9.0-SC-053    | [Prithika P]()          | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 23   | IIC9.0-SC-054    | [Nivedhya S]()          | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 24   | IIC9.0-SC-055    | [Aswanth Jain C]()      | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 25   | IIC9.0-SC-056    | [Sujith R J]()          | AID          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 26   | IIC9.0-SC-058    | [Prajit S D]()          | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 27   | IIC9.0-SC-059    | [A. Santhosh]()         | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 28   | IIC9.0-SC-060    | [Sadhika M]()           | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 29   | IIC9.0-SC-061    | [T S Abhijith]()        | CYS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 30   | IIC9.0-SC-062    | [Harita J]()            | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 31   | IIC9.0-SC-063    | [Raghavi S N]()         | MAT          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 32   | IIC9.0-SC-064    | [Trishna Sri S]()       | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 33   | IIC9.0-SC-065    | [Devananda Shindey]()   | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 34   | IIC9.0-SC-066    | [Selvanisha V]()        | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 35   | IIC9.0-SC-067    | [Jai Nivas V]()         | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 36   | IIC9.0-SC-068    | [Prem Kumar S]()        | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 37   | IIC9.0-SC-069    | [Sutharsan R]()         | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 38   | IIC9.0-SC-070    | [Mruthun]()             | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 39   | IIC9.0-SC-071    | [Aparna Sudeep]()       | ARC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 40   | IIC9.0-SC-072    | [Joyce Merlin Pradeepa]()      | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 41   | IIC9.0-SC-073    | [Jangala Ganesh Sri Sushant]() | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 42   | IIC9.0-SC-074    | [Shree Sahana]()               | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 43   | IIC9.0-SC-075    | [Gobitha G J]()                | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 44   | IIC9.0-SC-076    | [Aswath S]()                   | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 45   | IIC9.0-SC-077    | [R M Alagarasi]()              | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 46   | IIC9.0-SC-078    | [M Prakalya]() | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 18   | IIC9.0-SC-048    | [Dhaniksha V]()         | EEE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 19   | IIC9.0-SC-049    | [Nikkil Prithvin R R]() | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 20   | IIC9.0-SC-050    | [A Ritesh]()            | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 21   | IIC9.0-SC-051    | [Lakshitha Kumar V M]() | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 22   | IIC9.0-SC-052    | [Prithika P]()          | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 23   | IIC9.0-SC-053    | [Nivedhya S]()          | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 24   | IIC9.0-SC-054    | [Aswanth Jain C]()      | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 25   | IIC9.0-SC-055    | [Sujith R J]()          | AID          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 26   | IIC9.0-SC-056    | [Prajit S D]()          | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 27   | IIC9.0-SC-057    | [A. Santhosh]()         | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 28   | IIC9.0-SC-058    | [Sadhika M]()           | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 29   | IIC9.0-SC-059    | [T S Abhijith]()        | CYS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 30   | IIC9.0-SC-060    | [Raghavi S N]()         | MAT          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 31   | IIC9.0-SC-061    | [Trishna Sri S]()       | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 32   | IIC9.0-SC-062    | [Devananda Shindey]()   | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 33   | IIC9.0-SC-063    | [Selvanisha V]()        | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 34   | IIC9.0-SC-064    | [Jai Nivas V]()         | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 35   | IIC9.0-SC-065    | [Prem Kumar S]()        | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 36   | IIC9.0-SC-066    | [Sutharsan R]()         | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 37   | IIC9.0-SC-067    | [Mruthun]()             | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 38   | IIC9.0-SC-068    | [Aparna Sudeep]()       | ARC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 39   | IIC9.0-SC-069    | [Joyce Merlin Pradeepa]()      | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 40   | IIC9.0-SC-070    | [Jangala Ganesh Sri Sushant]() | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 41   | IIC9.0-SC-071    | [Shree Sahana]()               | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 42   | IIC9.0-SC-072    | [Gobitha G J]()                | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 43   | IIC9.0-SC-073    | [Aswath S]()                   | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 44   | IIC9.0-SC-074    | [R M Alagarasi]()              | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 45   | IIC9.0-SC-075    | [M Prakalya]()                 | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
