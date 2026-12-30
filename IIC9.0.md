@@ -7,7 +7,7 @@
 
 ## IIC9.0 Memberships 
 
-![](https://img.shields.io/badge/Total_Members-45-purple) </br>
+![](https://img.shields.io/badge/Total_Members-50-purple) </br>
 ![](https://img.shields.io/badge/Total_Innovation_Ambassadors-34-yellow) ![](https://img.shields.io/badge/Innovation_Ambassadors_Nominated_in_9.0-0-yellow)
 
 | S.No | Membership ID    | Name                                                         |   Department/Branch  |    Innovation Ambassador |
@@ -48,7 +48,7 @@
 | 34   | IIC9.0-SC-064    | [Jai Nivas V]()         | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
 | 35   | IIC9.0-SC-065    | [Prem Kumar S]()        | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
 | 36   | IIC9.0-SC-066    | [Sutharsan R]()         | CCE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
-| 37   | IIC9.0-SC-067    | [Mruthun]()             | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 37   | IIC9.0-SC-067    | [Mruthun P K]()         | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
 | 38   | IIC9.0-SC-068    | [Aparna Sudeep]()       | ARC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
 | 39   | IIC9.0-SC-069    | [Joyce Merlin Pradeepa]()      | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
 | 40   | IIC9.0-SC-070    | [Jangala Ganesh Sri Sushant]() | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
@@ -57,3 +57,8 @@
 | 43   | IIC9.0-SC-073    | [Aswath S]()                   | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
 | 44   | IIC9.0-SC-074    | [R M Alagarasi]()              | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
 | 45   | IIC9.0-SC-075    | [M Prakalya]()                 | ARC | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 46   | IIC9.0-SC-076    | [Dakshana R]()          | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 47   | IIC9.0-SC-077    | [Rohith Dhanyaa K]()    | EEE          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 48   | IIC9.0-SC-078    | [N Sabarish]()          | DAS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 49   | IIC9.0-SC-079    | [B Santosh]()           | ELC          | ![](https://img.shields.io/badge/Planned-2728-purple) |
+| 50   | IIC9.0-SC-080    | [Arun N]()              | CYS          | ![](https://img.shields.io/badge/Planned-2728-purple) |
